@@ -1,0 +1,19 @@
+skip_local_validator = true
+
+[toolchain]
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+quantum_escrow = "DQgScpGe1dsyCVpRAvmYzNnDQBXTF4iD7P2zCKHGdtD5"
+
+[provider]
+cluster = "https://edgenet.solana.com"
+wallet = "./deployer-keypair.json"
+
+[scripts]
+test = "npm run typecheck && npm test"
+
+[hooks]
